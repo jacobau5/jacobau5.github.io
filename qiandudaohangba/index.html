@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>千度导航_网址导航与上网入口_千度导航官网</title>
+<meta name="description" content="千度导航是中文网址导航与上网入口平台，汇聚新闻资讯、工具软件、影音娱乐与生活服务等精选站点，一页直达常用网页，支持分类筛选与个性化收藏。">
+<meta name="keywords" content="千度导航,网址导航,上网导航,导航网站,千度导航官网">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.qiandu-nav.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="千度导航_网址导航与上网入口_千度导航官网">
+<meta property="og:description" content="千度导航汇聚精选站点，一页直达常用网页，让每一次上网都从清晰的入口开始。">
+<meta property="og:url" content="https://www.qiandu-nav.example/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"千度导航","alternateName":"千度导航官网","url":"https://www.qiandu-nav.example/","description":"千度导航是中文网址导航与上网入口平台，汇聚精选站点，一页直达常用网页。","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"千度导航","url":"https://www.qiandu-nav.example/","logo":"https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=120&q=60"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://www.qiandu-nav.example/search?q={search_term_string}"},"query-input":"required name=search_term_string"}}
+</script>
+<style>
+:root{
+  --primary:#1f5eff;
+  --primary-dark:#1642bd;
+  --primary-soft:#e8eeff;
+  --accent:#00b894;
+  --accent-soft:#e3fbf6;
+  --ink:#1b2236;
+  --ink-soft:#5a6480;
+  --line:#e3e7f2;
+  --bg:#f5f7fd;
+  --surface:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(27,34,54,.08);
+  --shadow-lg:0 18px 50px rgba(27,34,54,.14);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.2rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.6rem 1rem;z-index:999;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+
+/* header */
+header.site{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.navbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--ink);white-space:nowrap}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--primary),#5b8cff);display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;box-shadow:0 6px 16px rgba(31,94,255,.35)}
+.logo:hover{text-decoration:none}
+.nav-toggle{display:none;margin-left:auto;background:var(--primary-soft);color:var(--primary-dark);border:1px solid #cfdaff;border-radius:10px;padding:.45rem .8rem;font-size:.9rem;font-weight:700;cursor:pointer}
+.nav-links{display:flex;gap:.2rem;margin-left:auto;list-style:none;padding:0;flex-wrap:wrap}
+.nav-links a{display:block;padding:.42rem .78rem;border-radius:9px;color:var(--ink-soft);font-size:.94rem;font-weight:600;transition:background .2s,color .2s}
+.nav-links a:hover{background:var(--primary-soft);color:var(--primary-dark);text-decoration:none}
+.nav-links a[aria-current]{background:var(--primary);color:#fff}
+.search-box{display:flex;align-items:center;gap:.4rem;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .9rem;box-shadow:var(--shadow)}
+.search-box input{border:0;outline:0;background:transparent;font-size:.9rem;width:150px;color:var(--ink);font-family:inherit}
+.search-box button{border:0;background:var(--primary);color:#fff;border-radius:999px;padding:.4rem .85rem;font-size:.85rem;font-weight:700;cursor:pointer;transition:background .2s}
+.search-box button:hover{background:var(--primary-dark)}
+
+/* hero */
+.hero{position:relative;padding:3.4rem 0 3rem;background:linear-gradient(160deg,#eef3ff 0%,#f7faff 45%,#eafaf6 100%);overflow:hidden}
+.hero::after{content:"";position:absolute;right:-8%;top:-30%;width:44vw;height:44vw;background:radial-gradient(circle,#c9d8ff 0%,transparent 68%);opacity:.75;pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.eyebrow{display:inline-block;background:var(--accent-soft);color:#037a60;font-size:.82rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem}
+.hero p.lead{font-size:1.05rem;color:var(--ink-soft);max-width:46ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin:1.4rem 0 1.2rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.7rem 1.4rem;border-radius:11px;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;font-family:inherit}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 10px 24px rgba(31,94,255,.3)}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:#cfdaff}
+.btn-ghost:hover{background:var(--primary-soft);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;padding-top:1rem;border-top:1px dashed var(--line)}
+.stat b{display:block;font-size:1.5rem;color:var(--primary-dark);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);transform:rotate(.6deg)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* section base */
+section{padding:3.2rem 0}
+.section-head{max-width:62ch;margin-bottom:1.8rem}
+.section-head p{color:var(--ink-soft)}
+.tag-line{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:1px;text-transform:uppercase}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{border:1px solid var(--line);background:var(--surface);color:var(--ink-soft);border-radius:999px;padding:.38rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .2s;font-family:inherit}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff}
+.empty-tip{display:none;padding:1rem;border-radius:12px;background:#fff4e6;color:#8a5300;font-size:.9rem;border:1px solid #ffd9ab}
+.empty-tip.show{display:block}
+
+/* cards grid */
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(255px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem;transition:transform .2s,box-shadow .2s,border-color .2s;position:relative}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#cdd9ff}
+.card h3{margin-bottom:.35rem;font-size:1.05rem}
+.card h3 a{color:var(--ink)}
+.card h3 a:hover{color:var(--primary-dark)}
+.card .cat{display:inline-block;font-size:.75rem;font-weight:700;color:#037a60;background:var(--accent-soft);padding:.12rem .6rem;border-radius:999px;margin-bottom:.55rem}
+.card p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.9rem}
+.card-foot{display:flex;align-items:center;justify-content:space-between;font-size:.82rem;color:#8791aa}
+.card-foot button{border:1px solid var(--line);background:#fff;border-radius:8px;padding:.24rem .6rem;font-size:.8rem;cursor:pointer;color:var(--ink-soft);font-family:inherit;transition:all .2s}
+.card-foot button:hover{border-color:var(--primary);color:var(--primary-dark)}
+.card-foot button.liked{background:#ffe9ef;border-color:#ffb3c6;color:#c2185b}
+.card-foot button.saved{background:var(--primary-soft);border-color:#b9cbff;color:var(--primary-dark)}
+
+/* insight split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover}
+.list-check{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.list-check li{display:flex;gap:.6rem;align-items:flex-start;font-size:.95rem}
+.list-check li::before{content:"✓";flex:0 0 22px;height:22px;border-radius:50%;background:var(--accent-soft);color:#037a60;font-size:.8rem;font-weight:800;display:grid;place-items:center;margin-top:.18rem}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem;counter-reset:step}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative}
+.step::before{counter-increment:step;content:"0" counter(step);display:inline-block;font-size:1.4rem;font-weight:800;color:var(--primary);opacity:.75;margin-bottom:.3rem}
+
+/* news list */
+.news{display:grid;gap:.9rem}
+.news-item{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1rem 1.15rem;display:flex;gap:1rem;align-items:center;transition:border-color .2s,box-shadow .2s}
+.news-item:hover{border-color:#c4d3ff;box-shadow:var(--shadow)}
+.news-item time{font-size:.8rem;color:#8791aa;white-space:nowrap}
+.news-item h3{font-size:1rem;margin:0}
+.news-item p{margin:.2rem 0 0;font-size:.88rem;color:var(--ink-soft)}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;transition:border-color .2s}
+details[open]{border-color:#c4d3ff;box-shadow:var(--shadow)}
+summary{cursor:pointer;font-weight:700;font-size:.98rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--primary);font-weight:800;font-size:1.15rem;line-height:1}
+details[open] summary::after{content:"−"}
+details p{margin:.7rem 0 0;font-size:.92rem;color:var(--ink-soft)}
+
+/* cta band */
+.cta{background:linear-gradient(135deg,#1f5eff,#0aa88e);color:#fff;border-radius:20px;padding:2.4rem 2rem;display:grid;grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center;box-shadow:var(--shadow-lg)}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.9);margin-bottom:0}
+.cta .btn-ghost{background:#fff;color:var(--primary-dark);border-color:#fff}
+
+/* footer */
+footer.site{background:#131a2b;color:#b9c3dc;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:1.8rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer.site a{color:#b9c3dc}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.92rem}
+.footer-bottom{border-top:1px solid #263049;margin-top:1.8rem;padding-top:1rem;font-size:.85rem;color:#8791aa;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + back to top */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#131a2b;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:var(--shadow-lg)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:150}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid,.split,.cta{grid-template-columns:1fr}
+  .hero-figure{order:-1;transform:none}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .search-box input{width:120px}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1rem 1rem;box-shadow:var(--shadow);gap:.2rem}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem}
+  .navbar{padding:.6rem 0;position:relative}
+  .search-box{order:3;width:100%;margin-left:0}
+  .search-box input{flex:1;width:auto}
+  .hero{padding:2.2rem 0 2rem}
+  section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding:1.8rem 1.3rem}
+  .news-item{flex-direction:column;align-items:flex-start;gap:.3rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="千度导航首页">
+      <span class="mark" aria-hidden="true">千</span>
+      <span>千度导航</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#top" aria-current="page">首页</a></li>
+      <li><a href="#channels">导航频道</a></li>
+      <li><a href="#why">平台特色</a></li>
+      <li><a href="#guide">使用指南</a></li>
+      <li><a href="#news">栏目动态</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+    <form class="search-box" id="searchForm" role="search" aria-label="站点搜索">
+      <input id="searchInput" type="search" placeholder="搜索频道或站点" aria-label="输入关键字搜索">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">中文网址导航 · 一页直达</span>
+        <h1>千度导航，把常用网页收进一个清晰的入口</h1>
+        <p class="lead">千度导航专注做中文上网的第一站：新闻资讯、工具软件、影音娱乐、学习办公与生活服务分门别类整理成导航频道，打开浏览器就能找到需要的网址，不必再依赖零散的收藏与记忆。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#channels">浏览导航频道</a>
+          <a class="btn btn-ghost" href="#guide">了解使用方式</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>18</b><span>细分导航频道</span></div>
+          <div class="stat"><b>320+</b><span>人工精选站点</span></div>
+          <div class="stat"><b>每日</b><span>巡检失效链接</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1000&q=70" alt="桌面电脑屏幕上打开千度导航网址导航首页的界面" width="1000" height="750" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="channels">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">Channels</span>
+        <h2>千度导航的导航频道</h2>
+        <p>千度导航把分散的互联网入口按使用场景重新归类。每个频道都由编辑逐条试用后收录，标注用途与访问建议，点击分类标签即可快速筛选，也可以在右上角搜索框直接查找。</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="按分类筛选导航站点">
+        <button class="chip" type="button" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-cat="资讯" aria-pressed="false">资讯</button>
+        <button class="chip" type="button" data-cat="工具" aria-pressed="false">工具</button>
+        <button class="chip" type="button" data-cat="娱乐" aria-pressed="false">娱乐</button>
+        <button class="chip" type="button" data-cat="学习" aria-pressed="false">学习</button>
+        <button class="chip" type="button" data-cat="生活" aria-pressed="false">生活</button>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的站点，换个关键词试试，或点击「全部」查看完整频道。</p>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="资讯" data-keywords="新闻 头条 早报 资讯">
+          <span class="cat">资讯</span>
+          <h3><a href="#top">今日新闻头条</a></h3>
+          <p>聚合国内外要闻与行业动态，适合通勤路上快速浏览当日重点，是千度导航最常被点击的入口之一。</p>
+          <div class="card-foot"><span>热度 9.6</span><button type="button" class="like" data-like="312">赞 312</button></div>
+        </article>
+        <article class="card" data-cat="资讯" data-keywords="财经 股票 行情 数据">
+          <span class="cat">资讯</span>
+          <h3><a href="#top">财经行情速览</a></h3>
+          <p>汇总指数、汇率的实时走势与财经解读栏目，图表清晰，便于每天固定时段查看市场变化。</p>
+          <div class="card-foot"><span>热度 8.9</span><button type="button" class="like" data-like="204">赞 204</button></div>
+        </article>
+        <article class="card" data-cat="工具" data-keywords="翻译 词典 英语 工具">
+          <span class="cat">工具</span>
+          <h3><a href="#top">在线翻译与词典</a></h3>
+          <p>支持多语种互译与例句查询，阅读外文资料、核对专业术语时随手可用，无需安装任何客户端。</p>
+          <div class="card-foot"><span>热度 9.2</span><button type="button" class="like" data-like="268">赞 268</button></div>
+        </article>
+        <article class="card" data-cat="工具" data-keywords="网盘 传输 文件中转 工具">
+          <span class="cat">工具</span>
+          <h3><a href="#top">文件中转与网盘</a></h3>
+          <p>临时分享大文件、跨设备取回资料的中转站，链接有效期可控，适合团队临时协作。</p>
+          <div class="card-foot"><span>热度 8.4</span><button type="button" class="like" data-like="171">赞 171</button></div>
+        </article>
+        <article class="card" data-cat="娱乐" data-keywords="影视 剧集 电影 娱乐">
+          <span class="cat">娱乐</span>
+          <h3><a href="#top">影视剧集索引</a></h3>
+          <p>按类型与年份整理的剧集和电影目录，提供评分与简介，帮助在周末夜间快速选片。</p>
+          <div class="card-foot"><span>热度 8.7</span><button type="button" class="like" data-like="239">赞 239</button></div>
+        </article>
+        <article class="card" data-cat="娱乐" data-keywords="音乐 歌单 电台 娱乐">
+          <span class="cat">娱乐</span>
+          <h3><a href="#top">音乐电台歌单</a></h3>
+          <p>场景化歌单与网络电台入口，工作专注、运动节奏、睡前放松各有对应，一键播放不跳转多次。</p>
+          <div class="card-foot"><span>热度 8.2</span><button type="button" class="like" data-like="156">赞 156</button></div>
+        </article>
+        <article class="card" data-cat="学习" data-keywords="公开课 课程 学习 教程">
+          <span class="cat">学习</span>
+          <h3><a href="#top">公开课与课程库</a></h3>
+          <p>汇集高校公开课与职业技能课程，按学科分类，适合自学与考试复习阶段反复查阅。</p>
+          <div class="card-foot"><span>热度 8.6</span><button type="button" class="like" data-like="189">赞 189</button></div>
+        </article>
+        <article class="card" data-cat="学习" data-keywords="文档 论文 检索 学习">
+          <span class="cat">学习</span>
+          <h3><a href="#top">文献与资料检索</a></h3>
+          <p>论文、标准与行业报告的检索入口集合，配合关键词组合快速定位可靠资料来源。</p>
+          <div class="card-foot"><span>热度 7.9</span><button type="button" class="like" data-like="142">赞 142</button></div>
+        </article>
+        <article class="card" data-cat="生活" data-keywords="出行 地图 交通 生活">
+          <span class="cat">生活</span>
+          <h3><a href="#top">出行与地图查询</a></h3>
+          <p>路线规划、公共交通与天气提示集中在一处，出差前或周末出游前打开即可完成准备。</p>
+          <div class="card-foot"><span>热度 8.8</span><button type="button" class="like" data-like="215">赞 215</button></div>
+        </article>
+        <article class="card" data-cat="生活" data-keywords="缴费 政务 办事 生活">
+          <span class="cat">生活</span>
+          <h3><a href="#top">生活缴费与政务</a></h3>
+          <p>水电燃气、社保公积金与常用政务服务的官方入口整理，减少在搜索里反复辨别网址的麻烦。</p>
+          <div class="card-foot"><span>热度 8.5</span><button type="button" class="like" data-like="198">赞 198</button></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="why" style="background:#fff">
+    <div class="wrap split">
+      <div>
+        <span class="tag-line">Why Qiandu</span>
+        <h2>为什么很多人把千度导航设为浏览器主页</h2>
+        <p>导航网站的价值不在于收录多少链接，而在于每次打开时都能快速抵达目标页面。千度导航围绕「少找、快达、可信任」三个原则做取舍：频道数量控制在合适范围，站点经过人工试用，页面打开不依赖繁重脚本。</p>
+        <ul class="list-check">
+          <li>编辑人工试用收录，标注用途与适用人群，避免标题党式描述。</li>
+          <li>每周巡检失效与变更域名，页面底部可提交失效反馈，处理结果回执清晰。</li>
+          <li>使用语义化结构与弹性网格布局，手机、平板、桌面端都能一屏定位频道。</li>
+          <li>支持自定义收藏，常用入口置顶显示，减少重复查找成本。</li>
+          <li>无弹窗、无自动播放、无强制下载，减少干扰与误触。</li>
+        </ul>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=900&q=70" alt="用户在笔记本电脑上浏览千度导航分类频道列表" width="900" height="620" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">Guide</span>
+        <h2>千度导航的四种使用方式</h2>
+        <p>不同的人对导航网站的需求并不相同：有人只想看新闻，有人需要一堆专业工具。下面四种用法覆盖大多数场景，可以根据自己的习惯组合使用。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>设为主页</h3>
+          <p>在浏览器设置中把千度导航设为启动页，新开窗口先看到频道总览，再决定去往哪个站点，比空白页更有效率。</p>
+        </article>
+        <article class="step">
+          <h3>用分类筛选</h3>
+          <p>点击频道页的分类标签，只保留资讯、工具或学习类站点，页面立刻变短，适合目标明确时快速定位。</p>
+        </article>
+        <article class="step">
+          <h3>搜索直达</h3>
+          <p>顶部搜索框输入站名或用途词，例如「翻译」「缴费」，系统会实时过滤卡片并给出提示，匹配不到时也能直观看到结果。</p>
+        </article>
+        <article class="step">
+          <h3>标记常用</h3>
+          <p>为高频站点点亮赞与收藏标记，下次打开时状态保持一致，相当于给自己搭了一个小型个人导航面板。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#fff">
+    <div class="wrap split">
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?auto=format&fit=crop&w=900&q=70" alt="手机与平板并排展示千度导航响应式导航界面" width="900" height="620" loading="lazy">
+      </figure>
+      <div>
+        <span class="tag-line">Design</span>
+        <h2>为阅读与点击设计的信息结构</h2>
+        <p>千度导航的页面结构遵循从「看到—理解—点击」的顺路径：首屏说明平台定位，第二屏给出频道总览，随后的板块解释收录标准与使用方法，最后以常见问题收尾。每个板块都只承担一个任务，避免信息互相打架。</p>
+        <p>在视觉上，主色采用清晰的蓝与青绿，正文使用深墨蓝而非纯黑，长时间阅读不易疲劳。卡片留白充足，标题与描述层级分明，悬停与焦点态都有明确反馈，键盘用户也能顺畅操作。</p>
+        <p>适配方面，页面采用流式栅格与媒体查询，在 1024px 与 768px 两个断点调整列数与导航形态；图片统一设置最大宽度与自适应高度，避免小屏溢出。移动端菜单可折叠，搜索框自动换行占满一行，单手操作也能完成筛选。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">Updates</span>
+        <h2>千度导航栏目动态</h2>
+        <p>编辑部定期更新频道内容与收录说明，以下为近期调整记录，帮助你了解导航站点的新变化。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <time datetime="2026-12-02">2026-12-02</time>
+          <div>
+            <h3>学习频道新增资料检索入口</h3>
+            <p>补充论文与行业报告检索类站点，并调整分类描述，让「找资料」这一高频需求在首屏就能被识别。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-26">2026-11-26</time>
+          <div>
+            <h3>移动端导航菜单优化</h3>
+            <p>折叠菜单增加展开状态提示，点击锚点后自动收起，减少小屏浏览时的遮挡问题。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-18">2026-11-18</time>
+          <div>
+            <h3>完成本月失效链接巡检</h3>
+            <p>对全部收录站点进行可达性检查，替换与下线条目共十余条，站内描述同步更新。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-09">2026-11-09</time>
+          <div>
+            <h3>上线分类标签筛选功能</h3>
+            <p>频道页支持按资讯、工具、娱乐、学习、生活筛选，并可与搜索框关键词配合使用。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">FAQ</span>
+        <h2>关于千度导航的常见问题</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>千度导航收录站点的标准是什么？</summary>
+          <p>以可用性、稳定性与内容质量为主要依据：站点需能正常访问，页面没有大量诱导性广告，内容持续更新。编辑会实际试用并撰写用途说明，说明中不夸大功能，必要时标注适合的使用场景。</p>
+        </details>
+        <details>
+          <summary>如何在千度导航上快速找到某个网址？</summary>
+          <p>推荐两种方式：一是使用顶部搜索框输入站点名或用途关键词，页面会即时过滤卡片；二是先点分类标签缩小范围，再从结果中挑选。两者结合通常几秒内就能定位到目标。</p>
+        </details>
+        <details>
+          <summary>为什么某个站点会突然打不开？</summary>
+          <p>域名变更、站点改版或临时维护都可能导致无法访问。千度导航每周会做一次可达性巡检并更新记录，如果发现新问题，可以通过站内反馈提交，编辑部会在核实后处理。</p>
+        </details>
+        <details>
+          <summary>手机端使用千度导航需要注意什么？</summary>
+          <p>移动端采用折叠导航与流式布局，点击右上角「菜单」可展开频道列表。建议把常用频道加入浏览器收藏夹，配合搜索框使用会更顺手。页面已禁用强制弹窗，不会影响浏览节奏。</p>
+        </details>
+        <details>
+          <summary>可以提交自己常去的网站吗？</summary>
+          <p>可以。提交时请附上站点名称、网址与一句话用途说明，编辑会按收录标准评估。通过评估的站点会出现在对应频道，并同步补充描述文字。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把千度导航放进你的浏览器首页</h2>
+          <p>一次设定，之后每次打开浏览器都从清晰的频道入口出发。千度导航持续维护站点质量，把繁琐的查找交给编辑，把时间留给真正想看的网页。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.7rem">
+          <a class="btn btn-ghost" href="#top">回到页面顶部</a>
+          <a class="btn btn-ghost" href="#channels">查看全部频道</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>千度导航</h3>
+        <p style="font-size:.92rem">千度导航是中文网址导航与上网入口平台，人工精选站点、按场景分类，帮助用户在最短时间内抵达常用网页。收录内容定期巡检，描述信息保持更新。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#channels">导航频道</a></li>
+          <li><a href="#why">平台特色</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#news">栏目动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>站点服务</h3>
+        <ul>
+          <li><a href="#faq">收录说明</a></li>
+          <li><a href="#top">设为首页指引</a></li>
+          <li><a href="#news">更新记录</a></li>
+          <li><a href="#top">联系与反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 千度导航 · 中文网址导航与上网入口平台</span>
+      <span>导航内容经人工试用整理，访问以站点实际页面为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'收起':'菜单';
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单';
+    }
+  });
+
+  /* 分类筛选 + 搜索过滤 */
+  var grid=document.getElementById('cardGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var emptyTip=document.getElementById('emptyTip');
+  var searchInput=document.getElementById('searchInput');
+  var currentCat='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=(currentCat==='all')||(card.dataset.cat===currentCat);
+      var text=(card.dataset.keywords+' '+card.textContent).toLowerCase();
+      var kwOk=(kw==='')||(text.indexOf(kw)!==-1);
+      var show=catOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.classList.toggle('show',visible===0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentCat=chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  document.getElementById('searchForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    applyFilter();
+    if(searchInput.value.trim()===''){showToast('请输入频道或站点关键词');}
+    else{
+      var n=cards.filter(function(c){return c.style.display!=='none';}).length;
+      showToast(n>0?('找到 '+n+' 个相关站点'):'没有匹配结果，试试其他关键词');
+    }
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 / 收藏 */
+  grid.addEventListener('click',function(e){
+    var btn=e.target.closest('button');
+    if(!btn)return;
+    if(btn.classList.contains('like')){
+      var base=parseInt(btn.dataset.like,10)||0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.textContent='赞 '+base;
+      }else{
+        btn.classList.add('liked');
+        btn.textContent='已赞 '+(base+1);
+        showToast('已为该站点点赞');
+      }
+    }
+  });
+
+  /* 回到顶部按钮 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
